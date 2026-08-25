@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "id": "R001",
+      "name": "Sales Auto Approval",
+      "department": "Sales",
+      "max_amount": 500,
+      "decision": "APPROVED",
+      "reason": "Sales expenses under $500 are automatically approved."
+    },
+    {
+      "id": "R002",
+      "name": "High Value Escalation",
+      "max_amount": 2000,
+      "decision": "ESCALATED",
+      "reason": "Expenses above $2,000 require additional approval."
+    }
+  ]
+}

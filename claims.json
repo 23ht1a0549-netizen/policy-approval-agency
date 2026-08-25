@@ -1,0 +1,24 @@
+{
+  "claims": [
+    {
+      "employee": "Alice",
+      "department": "Sales",
+      "amount": 300
+    },
+    {
+      "employee": "Bob",
+      "department": "Sales",
+      "amount": 750
+    },
+    {
+      "employee": "Charlie",
+      "department": "Engineering",
+      "amount": 2500
+    },
+    {
+      "employee": "David",
+      "department": "HR",
+      "amount": 400
+    }
+  ]
+}
